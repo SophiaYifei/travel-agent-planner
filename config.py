@@ -1,0 +1,15 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+# OpenRouter (LLM gateway)
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
+
+# Google Places
+GOOGLE_PLACES_API_KEY = os.getenv("GOOGLE_PLACES_API_KEY")
+
+# Model config
+MODEL_NAME = "openai/gpt-4.1-mini"  # Agent model — via OpenRouter
+JUDGE_MODEL_NAME = "openai/gpt-5.4"  # Eval judge model — stronger than agent to reduce self-bias
+MAX_AGENT_ITERATIONS = 15

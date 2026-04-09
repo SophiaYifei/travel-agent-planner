@@ -1,0 +1,254 @@
+{
+  "summary": {
+    "num_cases": 8,
+    "task_completion_rate": 1.0,
+    "avg_iterations": 3.12,
+    "avg_tool_calls": 6.38,
+    "avg_expected_tool_coverage": 0.94,
+    "forbidden_tool_violations": 0,
+    "budget_pass_rate": 1.0,
+    "judge_averages": {
+      "relevance": 4.12,
+      "completeness": 4.0,
+      "personalization": 4.0,
+      "practicality": 2.75
+    }
+  },
+  "results": [
+    {
+      "id": "couple_paris",
+      "name": "Couple Romantic Trip to Paris",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 6,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "search_places",
+        "search_places",
+        "find_vacation_rentals"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": 3000,
+      "estimated_total_cost": 2000.0,
+      "budget_ok": true,
+      "elapsed_seconds": 41.2,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 3,
+        "comment": "It fits the romantic culture-foodie brief well, but several hotel choices and the budget exceed the stated $3000 limit."
+      },
+      "response_preview": "### Trip Overview\nDestination: Paris, France  \nDates: 2026-05-10 to 2026-05-15  \nTravelers: 2 (Couple)  \nTravel Style: Culture, foodie, relaxation with a focus on romantic boutique hotels, candlelit dinners, and art museums.  \nBudget: $3000  \n\n---\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._  \n\n- May 10: Overcast, High 75."
+    },
+    {
+      "id": "friends_road_trip",
+      "name": "Friends Road Trip LA to Vegas",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 6,
+      "tools_used": [
+        "get_weather",
+        "search_places",
+        "search_places",
+        "search_places",
+        "search_places",
+        "find_vacation_rentals"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": null,
+      "estimated_total_cost": 2550.0,
+      "budget_ok": null,
+      "elapsed_seconds": 28.8,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 3,
+        "comment": "Strong Vegas nightlife fit, but dining depth and realistic logistics/cost details could be better."
+      },
+      "response_preview": "### Trip Overview\nDestination: Las Vegas, NV  \nDates: June 12 to June 15, 2026  \nGroup: 4 friends  \nTravel Style: Nightlife, foodie  \nTransportation: Road trip from Los Angeles, CA (car rental)  \nBudget: Flexible  \n\n---\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._\n\n- June 12: Clear sky, high 106.1\u00b0F, low 79.0\u00b0F, 5% chance "
+    },
+    {
+      "id": "solo_tokyo_budget",
+      "name": "Solo Budget Backpacker Tokyo",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 6,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "find_vacation_rentals",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": 1000,
+      "estimated_total_cost": 790.0,
+      "budget_ok": true,
+      "elapsed_seconds": 41.1,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 3,
+        "comment": "Good budget-focused Tokyo plan, but some activity details and cost assumptions are vague or inaccurate."
+      },
+      "response_preview": "### Trip Overview\nDestination: Tokyo, Japan  \nDates: 2026-07-01 to 2026-07-07  \nTraveler: Solo  \nTravel Style: Culture, Foodie, Adventure  \nBudget: $1000  \nTransportation: Flight from Los Angeles (LAX) to Tokyo (HND)  \n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._  \n- 2026-07-01: Light drizzle, high 89.2\u00b0F, low 78.5\u00b0F, 25% "
+    },
+    {
+      "id": "family_orlando",
+      "name": "Family Vacation Orlando",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 6,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "search_places",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 0.75,
+      "forbidden_tool_violation": false,
+      "budget": 5000,
+      "estimated_total_cost": 3220.0,
+      "budget_ok": true,
+      "elapsed_seconds": 30.8,
+      "judge_scores": {
+        "relevance": 5,
+        "completeness": 4,
+        "personalization": 5,
+        "practicality": 3,
+        "comment": "Well tailored to the family theme-park request, but costs and booking details are too vague for a fully practical plan."
+      },
+      "response_preview": "### Trip Overview\nFamily trip to Orlando, FL from July 20 to July 26, 2026. Two adults and two kids (ages 8 and 11). Travel style focuses on adventure and relaxation with visits to theme parks and staying at family-friendly hotels.\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._\n\n- July 20: Partly cloudy, high 93.7\u00b0F, low 77."
+    },
+    {
+      "id": "luxury_bali",
+      "name": "Luxury Honeymoon Bali",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 7,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "find_vacation_rentals",
+        "search_places",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": null,
+      "estimated_total_cost": 3800.0,
+      "budget_ok": null,
+      "elapsed_seconds": 34.2,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 3,
+        "comment": "Romantic and mostly complete, but some details are unrealistic for Bali and logistics/costs are too vague."
+      },
+      "response_preview": "### Trip Overview\nDestination: Bali, Indonesia  \nDates: August 1, 2026 to August 8, 2026  \nGroup: Couple  \nTravel style: Relaxation, nature, honeymoon  \nTransportation: Flight from New York (JFK) to Bali (DPS)  \nBudget: Flexible, no limit  \n\n---\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._\n\n- Aug 1: Dense drizzle, High 63."
+    },
+    {
+      "id": "weekend_nyc",
+      "name": "Weekend City Break NYC",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 7,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "find_vacation_rentals",
+        "search_places",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": 800,
+      "estimated_total_cost": 610.0,
+      "budget_ok": true,
+      "elapsed_seconds": 29.9,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 3,
+        "practicality": 2,
+        "comment": "It fits the weekend NYC brief but uses unrealistic lodging for the budget and lacks concrete Broadway and local transit details."
+      },
+      "response_preview": "### Trip Overview\nDestination: New York City  \nDates: 2026-05-22 to 2026-05-24  \nGroup: 2 friends  \nTravel style: Culture, foodie, shopping  \nTransportation: Flight from Boston (BOS) to New York City (JFK)  \nBudget: $800 total  \n\n---\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._\n\n- May 22: Moderate rain, High 54.6\u00b0F, Low 48"
+    },
+    {
+      "id": "adventure_costa_rica",
+      "name": "Adventure Trip Costa Rica",
+      "completed": true,
+      "iterations": 3,
+      "num_tool_calls": 7,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "find_vacation_rentals",
+        "search_places",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 1.0,
+      "forbidden_tool_violation": false,
+      "budget": 2000,
+      "estimated_total_cost": 1600.0,
+      "budget_ok": true,
+      "elapsed_seconds": 42.3,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 2,
+        "comment": "It matches the adventure brief well but is geographically scattered and weak on realistic logistics and budget accuracy."
+      },
+      "response_preview": "### Trip Overview\nDestination: Costa Rica  \nDates: 2026-09-10 to 2026-09-17  \nTravelers: 2 friends  \nTravel style: Adventure, nature  \nTransportation: Flight from Miami (MIA) to San Jos\u00e9 (SJO)  \nBudget: $2000 total  \n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates one year ago \u2014 treat them as a seasonal estimate and recheck closer to your trip._  \n\n- Sep 10: Moderate drizzle, high 76\u00b0F, low 60\u00b0F, 60% chance"
+    },
+    {
+      "id": "business_leisure_london",
+      "name": "Business + Leisure London",
+      "completed": true,
+      "iterations": 4,
+      "num_tool_calls": 6,
+      "tools_used": [
+        "get_weather",
+        "search_flights",
+        "search_places",
+        "search_places",
+        "search_places",
+        "search_places"
+      ],
+      "expected_tool_coverage": 0.75,
+      "forbidden_tool_violation": false,
+      "budget": 4000,
+      "estimated_total_cost": 2300.0,
+      "budget_ok": true,
+      "elapsed_seconds": 51.9,
+      "judge_scores": {
+        "relevance": 4,
+        "completeness": 4,
+        "personalization": 4,
+        "practicality": 3,
+        "comment": "It fits the business-then-leisure solo London brief well, but some hotel choices and budget details are too generic or inconsistent."
+      },
+      "response_preview": "### Trip Overview\nDestination: London, UK  \nDates: 2026-06-05 to 2026-06-11  \nTraveler: 1 solo traveler  \nTravel Style: Culture and foodie  \nTransportation: Flight from San Francisco (SFO) to London (LHR)  \nBudget: $4000 total  \nNotes: Business meetings first 3 days with need for a quiet hotel near the City of London. Leisure activities on last 3 days.\n\n---\n\n### Weather\n_Note: Trip is beyond the 16-day live forecast horizon, so the figures below are based on actual weather from the same dates on"
+    }
+  ]
+}
